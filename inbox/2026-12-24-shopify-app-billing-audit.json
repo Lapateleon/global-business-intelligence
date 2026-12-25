@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-24-shopify-app-billing-audit",
+  "title": "Shopify应用卸载后仍扣费：账单审计切口",
+  "source": {
+    "platform": "web",
+    "url": "https://www.hammadi.dev/blog/shopify-app-complaints-2027",
+    "author": null,
+    "published_at": null
+  },
+  "product": {
+    "url": null,
+    "name": "Shopify应用账单审计（机会）"
+  },
+  "revenue": {
+    "amount": null,
+    "currency": null,
+    "period": null,
+    "evidence_level": "third_party"
+  },
+  "summary": "43个热门应用418条1-2星评价中122条指计费问题：卸载后收费、用量费跳涨、自动升级。切口：逐应用对账+用量预警+卸载残留清理+申诉证据包，建议测试价29美元/月/店。",
+  "collected_at": "2026-12-25T19:40:00+08:00",
+  "tags": [
+    "shopify",
+    "saas",
+    "billing-audit",
+    "opportunity"
+  ]
+}

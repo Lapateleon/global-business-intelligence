@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-25-reasoning-effort-cost-optimizer",
+  "title": "AI编程默认最高推理档：token账贵8-9倍",
+  "source": {
+    "platform": "web",
+    "url": "https://realstartupideas.com/ideas/reasoning-effort-and-repo-prompt-cost-optimizer-for-ai-coding-teams",
+    "author": null,
+    "published_at": null
+  },
+  "product": {
+    "url": null,
+    "name": "推理档位与指令成本优化（机会）"
+  },
+  "revenue": {
+    "amount": null,
+    "currency": null,
+    "period": null,
+    "evidence_level": "third_party"
+  },
+  "summary": "X多帖称Max档花11美元而Low约1/8成本近同分；旧指令文件加重浪费。切口：按任务自动选推理档+清理仓库指令，建议测试价50-199美元/月。",
+  "collected_at": "2026-12-25T19:40:00+08:00",
+  "tags": [
+    "ai-coding",
+    "cost-optimization",
+    "opportunity"
+  ]
+}

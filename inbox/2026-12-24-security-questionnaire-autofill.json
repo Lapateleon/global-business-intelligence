@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-24-security-questionnaire-autofill",
+  "title": "小SaaS被企业安全问卷卡大单：单人版自动填充",
+  "source": {
+    "platform": "web",
+    "url": "https://www.microgaps.com/gaps/security-questionnaire-autofill-for-saas-founders",
+    "author": null,
+    "published_at": null
+  },
+  "product": {
+    "url": null,
+    "name": "安全问卷自动填充（机会）"
+  },
+  "revenue": {
+    "amount": 149,
+    "currency": "USD",
+    "period": "month",
+    "evidence_level": "third_party"
+  },
+  "summary": "创始人称因SOC2丢4万美元单、Vanta要2万美元/年；窄工具ResponseHub 149-799美元/月已有人付费，29-79美元单人档无人占。建议测试价49美元/月。收入为第三方报道的竞品定价，非本项目收入。",
+  "collected_at": "2026-12-25T19:40:00+08:00",
+  "tags": [
+    "b2b-saas",
+    "compliance",
+    "opportunity"
+  ]
+}

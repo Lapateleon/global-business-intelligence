@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-25-hyhongyu8-fxtwitter-monitor",
+  "title": "FxTwitter+Muse监控X信息差：五路信号每日简报",
+  "source": {
+    "platform": "X",
+    "url": "https://x.com/hyhongyu8/status/2136055260171084268",
+    "author": "红鱼 @HYhongyu8",
+    "published_at": "2026-12-24T19:03:00+08:00"
+  },
+  "product": {
+    "url": "https://github.com/FixTweet/FxTwitter",
+    "name": "FxTwitter/FxEmbed"
+  },
+  "revenue": {
+    "amount": null,
+    "currency": null,
+    "period": null,
+    "evidence_level": "unverified"
+  },
+  "summary": "帖子提出用免费开源FxTwitter读X公开帖，盯海外一人公司、小号爆款、免费福利、开源项目、AI一手消息，生成每日中文简报。未证明收入。2026-12-25实测：单帖读取稳定，search 503、profile/statuses 404，监控100账号靠现接口跑不通。",
+  "collected_at": "2026-12-25T19:40:00+08:00",
+  "tags": [
+    "information-gap",
+    "x-monitoring",
+    "open-source"
+  ]
+}

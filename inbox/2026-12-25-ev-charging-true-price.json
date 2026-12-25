@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-25-ev-charging-true-price",
+  "title": "没家充车主公共充电总价算不清：真实总价比价",
+  "source": {
+    "platform": "web",
+    "url": "https://post.smzdm.com/p/a03v0kmw/",
+    "author": null,
+    "published_at": null
+  },
+  "product": {
+    "url": null,
+    "name": "充电真实总价比价（机会）"
+  },
+  "revenue": {
+    "amount": null,
+    "currency": null,
+    "period": null,
+    "evidence_level": "third_party"
+  },
+  "summary": "公共充电涨价，电费+服务费+停车+占位费逐项算，同站不同平台服务费差0.3元/度。切口：真实总价比价+谷时提醒+月账单审计，建议测试价9.9元/月；风险在运营商实时数据难拿。",
+  "collected_at": "2026-12-25T19:40:00+08:00",
+  "tags": [
+    "ev-charging",
+    "china",
+    "opportunity"
+  ]
+}

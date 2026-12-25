@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-25-coding-agent-config-translator",
+  "title": "换AI编程工具手工翻译整套仓库规则：配置互译",
+  "source": {
+    "platform": "web",
+    "url": "https://realstartupideas.com/ideas/coding-agent-config-and-rule-portability-translator",
+    "author": null,
+    "published_at": null
+  },
+  "product": {
+    "url": null,
+    "name": "编程Agent配置互译（机会）"
+  },
+  "revenue": {
+    "amount": null,
+    "currency": null,
+    "period": null,
+    "evidence_level": "third_party"
+  },
+  "summary": "HN三帖合计约3300赞：规则/钩子/工具配置在Claude Code、Cursor等之间不互通。切口：一键互译+差异报告，建议测试价10-49美元/月。",
+  "collected_at": "2026-12-25T19:40:00+08:00",
+  "tags": [
+    "ai-coding",
+    "devtools",
+    "opportunity"
+  ]
+}
